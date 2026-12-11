@@ -41,7 +41,7 @@
     resources.helmReleases.cloudnative-pg.spec = {
       chart.spec = {
         chart = "cloudnative-pg";
-        version = "0.27.1";
+        version = "0.30.0";
         sourceRef = {
           kind = "HelmRepository";
           name = "cloudnative-pg";
